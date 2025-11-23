@@ -10,11 +10,11 @@ Kompletna dokumentacja REST-like JSON API dla systemu reComm.
 ### Dokumentacja endpointów
 
 #### Autentykacja
-- **[API_AUTH.md](API_AUTH.md)** - `AUTH` - Logowanie użytkownika
-- **[API_REGISTER.md](API_REGISTER.md)** - `REGISTER` - Rejestracja nowego użytkownika
+- **[API Autoryzacji](Auth)** - `AUTH` - Logowanie użytkownika
+- **[API Rejestracji](Register)** - `REGISTER` - Rejestracja nowego użytkownika
 
 #### System znajomych
-- **[API_FRIENDS.md](API_FRIENDS.md)** - Kompletna dokumentacja systemu znajomych:
+- **[API Przyjaciół](Friends)** - Kompletna dokumentacja systemu znajomych:
   - `SEND_FRIEND_REQUEST` - Wysłanie zaproszenia
   - `ACCEPT_FRIEND_REQUEST` - Akceptowanie zaproszenia
   - `REJECT_FRIEND_REQUEST` - Odrzucenie zaproszenia
@@ -22,7 +22,7 @@ Kompletna dokumentacja REST-like JSON API dla systemu reComm.
   - `GET_PENDING_REQUESTS` - Oczekujące zaproszenia
 
 #### System grup
-- **[API_GROUPS.md](API_GROUPS.md)** - Kompletna dokumentacja systemu grup:
+- **[API Grup](Groups)** - Kompletna dokumentacja systemu grup:
   - `CREATE_GROUP` - Utworzenie grupy
   - `ADD_MEMBER_TO_GROUP` - Dodanie członka do grupy
   - `UPDATE_GROUP_NAME` - Zmiana nazwy grupy
@@ -118,7 +118,7 @@ System obsługuje powiadomienia w czasie rzeczywistym przez te same połączenia
 }
 ```
 
-Więcej informacji: [API_OVERVIEW.md - Powiadomienia Push](API_OVERVIEW.md#powiadomienia-push)
+Więcej informacji: [Overview - Powiadomienia Push](Overview#powiadomienia-push)
 
 ---
 
@@ -141,7 +141,7 @@ Token otrzymujesz po:
 
 Token jest ważny przez **12 godzin**.
 
-Więcej informacji: [API_OVERVIEW.md - Autentykacja](API_OVERVIEW.md#autentykacja)
+Więcej informacji: [Overview - Autentykacja](Overview#autentykacja)
 
 ---
 
@@ -197,15 +197,6 @@ sock.sendall((json.dumps(request) + "\n").encode())
 response = sock.recv(4096).decode()
 print(json.loads(response))
 ```
-
-### Skrypt testowy
-
-```bash
-./test_groups.sh
-```
-
-Kompleksowy test wszystkich funkcjonalności.
-
 ---
 
 ## 📖 Struktura dokumentacji
@@ -227,7 +218,7 @@ Każdy plik dokumentacji zawiera:
 
 Dla problemów lub pytań dotyczących API:
 1. Sprawdź odpowiedni plik dokumentacji
-2. Zobacz [API_OVERVIEW.md](API_OVERVIEW.md) dla ogólnych informacji
+2. Zobacz [Overview](Overview) dla ogólnych informacji
 
 ---
 
