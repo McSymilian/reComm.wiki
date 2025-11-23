@@ -445,7 +445,7 @@ Dostępny jest skrypt bash do kompleksowego testowania:
 
 Dla szczegółowej dokumentacji poszczególnych grup metod, zobacz:
 
-- **[API_AUTH.md](API_AUTH.md)** - Autentykacja (AUTH)
-- **[API_REGISTER.md](API_REGISTER.md)** - Rejestracja (REGISTER)
-- **[API_FRIENDS.md](API_FRIENDS.md)** - System znajomych
-- **[API_GROUPS.md](API_GROUPS.md)** - System grup
+- **[Auth](Auth)** - Autentykacja (AUTH)
+- **[Register](Register)** - Rejestracja (REGISTER)
+- **[Friends](Friends)** - System znajomych
+- **[Groups](Groups)** - System grup
