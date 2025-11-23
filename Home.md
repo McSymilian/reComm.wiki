@@ -69,13 +69,13 @@ echo '{"method":"AUTH","body":{"username":"jan","password":"haslo123"}}' | nc lo
 ### 3. Wysłanie zaproszenia do znajomych
 
 ```bash
-echo '{"method":"SEND_FRIEND_REQUEST","body":{"token":"TWOJ_TOKEN","addresseeUsername":"anna"}}' | nc localhost 8080
+echo '{"method":"SEND_FRIEND_REQUEST","token":"TWOJ_TOKEN","body":{"addresseeUsername":"anna"}}' | nc localhost 8080
 ```
 
 ### 4. Utworzenie grupy
 
 ```bash
-echo '{"method":"CREATE_GROUP","body":{"token":"TWOJ_TOKEN","groupName":"Moja grupa"}}' | nc localhost 8080
+echo '{"method":"CREATE_GROUP","token":"TWOJ_TOKEN","body":{"groupName":"Moja grupa"}}' | nc localhost 8080
 ```
 
 ---
