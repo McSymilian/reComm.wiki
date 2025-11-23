@@ -98,7 +98,7 @@ echo '{"method":"CREATE_GROUP","body":{"token":"TWOJ_TOKEN","groupName":"Moja gr
 | `DELETE_GROUP` | ✅ | Usunięcie grupy | [API Grup](Groups#delete_group) |
 | `GET_USER_GROUPS` | ✅ | Lista grup użytkownika | [API Grup](Groups#get_user_groups) |
 | `GET_GROUP_DETAILS` | ✅ | Szczegóły grupy | [API Grup](Groups#get_group_details) |
-| `GET_GROUP_MEMBERS` | ✅ | Lista członków grupy | [v](Groups#get_group_members) |
+| `GET_GROUP_MEMBERS` | ✅ | Lista członków grupy | [API Grup](Groups#get_group_members) |
 
 ---
 
