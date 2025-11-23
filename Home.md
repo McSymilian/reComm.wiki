@@ -5,7 +5,7 @@ Kompletna dokumentacja REST-like JSON API dla systemu reComm.
 ## 📚 Spis treści
 
 ### Dokumentacja ogólna
-- **[Overview](Overview API)** - Przegląd API, format komunikacji, autentykacja, powiadomienia, bezpieczeństwo
+- **[Overview](Overview)** - Przegląd API, format komunikacji, autentykacja, powiadomienia, bezpieczeństwo
 
 ### Dokumentacja endpointów
 
