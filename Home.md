@@ -84,21 +84,21 @@ echo '{"method":"CREATE_GROUP","body":{"token":"TWOJ_TOKEN","groupName":"Moja gr
 
 | Metoda | Autentykacja | Opis | Dokumentacja |
 |--------|--------------|------|--------------|
-| `REGISTER` | ❌ | Rejestracja nowego użytkownika | [API_REGISTER.md](API_REGISTER.md) |
+| `REGISTER` | ❌ | Rejestracja nowego użytkownika | [API Rejestracji](Register) |
 | `AUTH` | ❌ | Logowanie użytkownika | [API_AUTH.md](API_AUTH.md) |
-| `SEND_FRIEND_REQUEST` | ✅ | Wysłanie zaproszenia do znajomych | [API_FRIENDS.md](API_FRIENDS.md#send_friend_request) |
-| `ACCEPT_FRIEND_REQUEST` | ✅ | Akceptowanie zaproszenia | [API_FRIENDS.md](API_FRIENDS.md#accept_friend_request) |
-| `REJECT_FRIEND_REQUEST` | ✅ | Odrzucenie zaproszenia | [API_FRIENDS.md](API_FRIENDS.md#reject_friend_request) |
-| `GET_FRIENDS` | ✅ | Lista znajomych | [API_FRIENDS.md](API_FRIENDS.md#get_friends) |
-| `GET_PENDING_REQUESTS` | ✅ | Oczekujące zaproszenia | [API_FRIENDS.md](API_FRIENDS.md#get_pending_requests) |
-| `CREATE_GROUP` | ✅ | Utworzenie grupy | [API_GROUPS.md](API_GROUPS.md#create_group) |
-| `ADD_MEMBER_TO_GROUP` | ✅ | Dodanie członka do grupy | [API_GROUPS.md](API_GROUPS.md#add_member_to_group) |
-| `UPDATE_GROUP_NAME` | ✅ | Zmiana nazwy grupy | [API_GROUPS.md](API_GROUPS.md#update_group_name) |
-| `LEAVE_GROUP` | ✅ | Opuszczenie grupy | [API_GROUPS.md](API_GROUPS.md#leave_group) |
-| `DELETE_GROUP` | ✅ | Usunięcie grupy | [API_GROUPS.md](API_GROUPS.md#delete_group) |
-| `GET_USER_GROUPS` | ✅ | Lista grup użytkownika | [API_GROUPS.md](API_GROUPS.md#get_user_groups) |
-| `GET_GROUP_DETAILS` | ✅ | Szczegóły grupy | [API_GROUPS.md](API_GROUPS.md#get_group_details) |
-| `GET_GROUP_MEMBERS` | ✅ | Lista członków grupy | [API_GROUPS.md](API_GROUPS.md#get_group_members) |
+| `SEND_FRIEND_REQUEST` | ✅ | Wysłanie zaproszenia do znajomych | [API Przyjaciół](Friends#send_friend_request) |
+| `ACCEPT_FRIEND_REQUEST` | ✅ | Akceptowanie zaproszenia | [API Przyjaciół](Friends#accept_friend_request) |
+| `REJECT_FRIEND_REQUEST` | ✅ | Odrzucenie zaproszenia | [API Przyjaciół](Friends#reject_friend_request) |
+| `GET_FRIENDS` | ✅ | Lista znajomych | [API Przyjaciół](Friends#get_friends) |
+| `GET_PENDING_REQUESTS` | ✅ | Oczekujące zaproszenia | [API Przyjaciół](Friends#get_pending_requests) |
+| `CREATE_GROUP` | ✅ | Utworzenie grupy | [API Grup](Groups#create_group) |
+| `ADD_MEMBER_TO_GROUP` | ✅ | Dodanie członka do grupy | [API Grup](Groups#add_member_to_group) |
+| `UPDATE_GROUP_NAME` | ✅ | Zmiana nazwy grupy | [API Grup](Groups#update_group_name) |
+| `LEAVE_GROUP` | ✅ | Opuszczenie grupy | [API Grup](Groups#leave_group) |
+| `DELETE_GROUP` | ✅ | Usunięcie grupy | [API Grup](Groups#delete_group) |
+| `GET_USER_GROUPS` | ✅ | Lista grup użytkownika | [API Grup](Groups#get_user_groups) |
+| `GET_GROUP_DETAILS` | ✅ | Szczegóły grupy | [API Grup](Groups#get_group_details) |
+| `GET_GROUP_MEMBERS` | ✅ | Lista członków grupy | [v](Groups#get_group_members) |
 
 ---
 
