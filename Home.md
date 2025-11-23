@@ -85,7 +85,7 @@ echo '{"method":"CREATE_GROUP","body":{"token":"TWOJ_TOKEN","groupName":"Moja gr
 | Metoda | Autentykacja | Opis | Dokumentacja |
 |--------|--------------|------|--------------|
 | `REGISTER` | ❌ | Rejestracja nowego użytkownika | [API Rejestracji](Register) |
-| `AUTH` | ❌ | Logowanie użytkownika | [API_AUTH.md](API_AUTH.md) |
+| `AUTH` | ❌ | Logowanie użytkownika | [API Autoryzacji](Auth) |
 | `SEND_FRIEND_REQUEST` | ✅ | Wysłanie zaproszenia do znajomych | [API Przyjaciół](Friends#send_friend_request) |
 | `ACCEPT_FRIEND_REQUEST` | ✅ | Akceptowanie zaproszenia | [API Przyjaciół](Friends#accept_friend_request) |
 | `REJECT_FRIEND_REQUEST` | ✅ | Odrzucenie zaproszenia | [API Przyjaciół](Friends#reject_friend_request) |
