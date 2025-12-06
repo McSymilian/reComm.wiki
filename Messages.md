@@ -25,8 +25,8 @@ Wysyła wiadomość do grupy. Nadawca musi być członkiem grupy.
 ```json
 {
   "method": "SEND_GROUP_MESSAGE",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
   "body": {
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
     "groupId": "550e8400-e29b-41d4-a716-446655440000",
     "content": "Hello everyone!"
   }
@@ -75,8 +75,8 @@ Pobiera wiadomości z grupy. Użytkownik musi być członkiem grupy.
 ```json
 {
   "method": "GET_GROUP_MESSAGES",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
   "body": {
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
     "groupId": "550e8400-e29b-41d4-a716-446655440000"
   }
 }
@@ -146,8 +146,8 @@ Wysyła wiadomość prywatną do znajomego. Użytkownicy muszą być znajomymi.
 ```json
 {
   "method": "SEND_PRIVATE_MESSAGE",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
   "body": {
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
     "receiverUsername": "bob",
     "content": "Hey Bob, how are you?"
   }
@@ -196,8 +196,8 @@ Pobiera prywatną konwersację z danym użytkownikiem. Użytkownicy muszą być 
 ```json
 {
   "method": "GET_PRIVATE_MESSAGES",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
   "body": {
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
     "otherUsername": "bob"
   }
 }
@@ -207,8 +207,8 @@ Pobiera prywatną konwersację z danym użytkownikiem. Użytkownicy muszą być 
 ```json
 {
   "method": "GET_PRIVATE_MESSAGES",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
   "body": {
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
     "otherUsername": "bob",
     "since": 1638360000,
     "limit": 50,
@@ -277,8 +277,8 @@ Alias dla `SEND_GROUP_MESSAGE` - zachowany dla kompatybilności wstecznej.
 ```json
 {
   "method": "SEND_MESSAGE",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
   "body": {
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
     "groupId": "550e8400-e29b-41d4-a716-446655440000",
     "content": "Hello everyone!"
   }
@@ -297,8 +297,8 @@ Uproszczona wersja `GET_GROUP_MESSAGES` - pobiera ostatnie wiadomości z grupy.
 ```json
 {
   "method": "GET_RECENT_MESSAGES",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
   "body": {
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
     "groupId": "550e8400-e29b-41d4-a716-446655440000",
     "limit": 50
   }
